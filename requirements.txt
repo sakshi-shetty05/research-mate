@@ -1,0 +1,7 @@
+
+crewai
+litellm
+streamlit
+python-dotenv
+requests
+ddgs
